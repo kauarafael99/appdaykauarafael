@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Japão Imperial (1868-1947)</title>
+
+  <!-- Todo o CSS desta página fica aqui dentro -->
+  <style>
+    /* ===== CORES ===== */
+    :root {
+      --azul: #0f1a3a;
+      --amarelo: #f2b827;
+      --branco: #f6f5f1;
+      --vermelho: #c8321f;
+    }
+
+    /* ===== BASE ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 80px;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: var(--branco);
+      color: var(--azul);
+      line-height: 1.6;
+    }
+
+    /* ===== MENU ===== */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 10;
+      background: var(--azul);
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header a {
+      color: var(--branco);
+      text-decoration: none;
+    }
+
+    .logo {
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
+
+    nav a {
+      margin-left: 20px;
+    }
+
+    nav a:hover {
+      color: var(--amarelo);
+    }
+
+    /* link da página em que você está */
+    nav a.atual {
+      color: var(--amarelo);
+      border-bottom: 2px solid var(--amarelo);
+    }
+
+    /* ===== CAPA: fundo azul com um círculo vermelho de enfeite ===== */
+    .capa {
+      background: var(--azul);
+      color: var(--branco);
+      text-align: center;
+      padding: 160px 20px 90px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .capa::before {
+      content: "";
+      position: absolute;
+      width: 320px;
+      height: 320px;
+      border-radius: 50%;
+      background: var(--vermelho);
+      opacity: 0.25;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+    /* o texto precisa ficar na frente do círculo */
+    .capa p,
+    .capa h1 {
+      position: relative;
+    }
+
+    .capa h1 {
+      font-size: 3.5rem;
+      margin: 10px 0 16px;
+    }
+
+    .capa-texto {
+      max-width: 560px;
+      margin: 0 auto;
+    }
+
+    /* ===== SEÇÕES ===== */
+    .secao {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 80px 20px;
+    }
+
+    .secao p {
+      margin-bottom: 16px;
+    }
+
+    .secao a {
+      color: var(--vermelho);
+      font-weight: bold;
+    }
+
+    h2 {
+      font-size: 2rem;
+      line-height: 1.25;
+      margin-bottom: 20px;
+      border-bottom: 4px solid var(--vermelho);
+      display: inline-block;
+    }
+
+    /* seção com fundo cinza: o fundo ocupa a largura toda,
+       e o padding lateral alinha o texto com as outras seções */
+    .fundo-claro {
+      max-width: none;
+      background: #e9e7df;
+      padding: 80px max(20px, calc((100% - 660px) / 2));
+    }
+
+    /* ===== LINHA DO TEMPO ===== */
+    .tempo {
+      list-style: none;
+      border-left: 3px solid var(--vermelho);
+      padding-left: 20px;
+    }
+
+    .tempo li {
+      margin-bottom: 20px;
+    }
+
+    .tempo strong {
+      display: block;
+      color: var(--vermelho);
+      font-size: 1.1rem;
+    }
+
+    /* ===== LISTA DE PONTOS ===== */
+    .pontos {
+      padding-left: 20px;
+    }
+
+    .pontos li {
+      margin-bottom: 12px;
+    }
+
+    /* aviso sobre os crimes de guerra */
+    .aviso-historico {
+      border-left: 4px solid var(--vermelho);
+      padding-left: 14px;
+      font-style: italic;
+    }
+
+    /* ===== RODAPÉ ===== */
+    footer {
+      background: var(--azul);
+      color: var(--branco);
+      text-align: center;
+      padding: 24px;
+    }
+
+    /* ===== CELULAR ===== */
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 6px;
+        padding: 10px 12px;
+      }
+
+      nav a {
+        margin: 0 7px;
+        font-size: 0.85rem;
+      }
+
+      html {
+        scroll-padding-top: 100px;
+      }
+
+      .capa {
+        padding-top: 170px;
+      }
+
+      .capa h1 {
+        font-size: 2.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- MENU -->
+  <header>
+    <a href="index.html" class="logo">Jiu-Jitsu Day</a>
+    <nav>
+      <a href="index.html#programacao">Programação</a>
+      <a href="index.html#ingressos">Ingressos</a>
+      <a href="index.html#inscricao">Inscrição</a>
+      <a href="japao.html" class="atual">Japão Imperial</a>
+    </nav>
+  </header>
+
+  <!-- CAPA -->
+  <section class="capa">
+    <p>1868 a 1947</p>
+    <h1>Japão Imperial</h1>
+    <p class="capa-texto">
+      Como um país de senhores feudais virou, em menos de 50 anos, uma potência
+      industrial e militar, e como esse caminho terminou na Segunda Guerra Mundial.
+    </p>
+  </section>
+
+  <!-- RESUMO -->
+  <section class="secao">
+    <h2>O que foi o Japão Imperial</h2>
+    <p>
+      "Japão Imperial" é o nome dado ao período em que o Japão foi um império
+      moderno, governado em nome do imperador. Começou com a Restauração Meiji,
+      em 1868, e terminou com a derrota na Segunda Guerra e a nova Constituição,
+      em vigor desde 1947.
+    </p>
+    <p>
+      Nesse período o país abandonou o sistema feudal, se industrializou, venceu
+      guerras contra a China e a Rússia, conquistou colônias na Ásia e, nos anos
+      1930, passou a ser dominado pelos militares.
+    </p>
+  </section>
+
+  <!-- LINHA DO TEMPO -->
+  <section class="secao fundo-claro">
+    <h2>Linha do tempo</h2>
+    <ul class="tempo">
+      <li><strong>1853</strong> Navios de guerra dos Estados Unidos, comandados por Perry, chegam à baía de Edo e pressionam o Japão a abrir seus portos.</li>
+      <li><strong>1868</strong> Restauração Meiji: o poder dos xoguns termina e o imperador Meiji passa a ser o centro do Estado. A capital muda para Tóquio.</li>
+      <li><strong>1889</strong> Promulgação da Constituição Meiji, a primeira do Japão, com um Parlamento de poderes limitados.</li>
+      <li><strong>1894-1895</strong> Guerra Sino-Japonesa: o Japão vence a China e ganha Taiwan.</li>
+      <li><strong>1904-1905</strong> Guerra Russo-Japonesa: a vitória sobre a Rússia faz do Japão uma potência reconhecida.</li>
+      <li><strong>1910</strong> O Japão anexa a Coreia, que ficará sob domínio japonês até 1945.</li>
+      <li><strong>1931</strong> Invasão da Manchúria, no nordeste da China. Os militares ganham cada vez mais poder.</li>
+      <li><strong>1937</strong> Começa a guerra total contra a China. Em dezembro ocorre o Massacre de Nanquim.</li>
+      <li><strong>1941</strong> Ataque a Pearl Harbor, em 7 de dezembro: o Japão entra na Segunda Guerra contra os Estados Unidos.</li>
+      <li><strong>1945</strong> Bombas atômicas em Hiroshima (6 de agosto) e Nagasaki (9 de agosto). O Japão se rende, e a assinatura é em 2 de setembro.</li>
+      <li><strong>1947</strong> Entra em vigor a nova Constituição, que faz do imperador apenas um símbolo e proíbe a guerra como política do Estado.</li>
+    </ul>
+  </section>
+
+  <!-- MEIJI -->
+  <section class="secao">
+    <h2>A Era Meiji: a modernização</h2>
+    <p>
+      Depois de 1868, o governo copiou o que achava melhor do Ocidente e adaptou ao Japão.
+      As principais mudanças foram:
+    </p>
+    <ul class="pontos">
+      <li><strong>Fim do feudalismo.</strong> Em 1871 os domínios dos senhores feudais foram extintos e o país passou a ser governado de forma centralizada.</li>
+      <li><strong>Exército por recrutamento.</strong> A lei de 1873 criou um exército nacional e tirou o monopólio das armas dos samurais. Eles se revoltaram em 1877, na Rebelião de Satsuma, e foram derrotados.</li>
+      <li><strong>Indústria e transporte.</strong> A primeira ferrovia, entre Tóquio e Yokohama, abriu em 1872. Fábricas, bancos e estaleiros cresceram rápido.</li>
+      <li><strong>Educação.</strong> A escola passou a ser obrigatória, o que formou uma população alfabetizada.</li>
+      <li><strong>Religião de Estado.</strong> O xintoísmo foi usado para reforçar a ideia de que o imperador era sagrado.</li>
+    </ul>
+  </section>
+
+  <!-- EXPANSÃO E GUERRA -->
+  <section class="secao fundo-claro">
+    <h2>Expansão e guerra</h2>
+    <p>
+      O Japão tinha poucos recursos naturais, como carvão, ferro e petróleo, e via
+      as potências europeias dominando a Ásia. Seus governos concluíram que precisavam
+      de colônias e de força militar para não serem dominados também.
+    </p>
+    <p>
+      A partir de 1931 o exército passou a agir por conta própria e o governo civil
+      perdeu o controle. A guerra na China e a ocupação de territórios do Sudeste
+      Asiático levaram a sanções dos Estados Unidos, inclusive de petróleo, e
+      esse impasse levou ao ataque a Pearl Harbor.
+    </p>
+    <p class="aviso-historico">
+      O domínio japonês foi marcado por violência contra as populações ocupadas, como o Massacre de
+      Nanquim (1937), o trabalho forçado e o sistema das chamadas "mulheres de
+      conforto". Esse passado ainda gera tensão entre o Japão, a China e a Coreia do Sul.
+    </p>
+  </section>
+
+  <!-- CULTURA E JIU-JITSU -->
+  <section class="secao">
+    <h2>Cultura, artes marciais e Brasil</h2>
+    <p>
+      Com o fim dos samurais, as artes marciais tradicionais ficaram em risco. Em 1882,
+      Jigoro Kano criou o judô a partir do jiu-jitsu e fundou o Kodokan, em Tóquio.
+      O judô se espalhou pelo mundo e mais tarde ajudou a formar o jiu-jitsu brasileiro.
+    </p>
+    <p>
+      A imigração japonesa para o Brasil começou em 1908, com o navio Kasato Maru, que
+      chegou ao porto de Santos. Em 1914 chegou Mitsuyo Maeda, lutador do Kodokan, que
+      ensinou Carlos Gracie em Belém. Dessa troca nasceu o jiu-jitsu brasileiro,
+      tema do evento da <a href="index.html">primeira página</a>.
+    </p>
+  </section>
+
+  <!-- LEGADO -->
+  <section class="secao fundo-claro">
+    <h2>O legado</h2>
+    <p>
+      Após a rendição, o Japão foi ocupado pelos Estados Unidos até 1952. Foram feitas
+      reformas profundas: nova Constituição, voto feminino, reforma agrária e
+      desmilitarização. O imperador continuou no cargo, mas sem poder político.
+    </p>
+    <p>
+      O país se reconstruiu e, nas décadas seguintes, tornou-se uma das maiores
+      economias do mundo. Hoje o Japão é uma democracia parlamentar, e o
+      período imperial segue sendo debatido nos livros, nas escolas e na política.
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2026 Jiu-Jitsu Day · Página de história</p>
+    <video width="1280" height="680" controls>
+      <source src="imagem/YTSave.to_YouTube_Media_0UZzNnpEZZM_O-IMPERIALISMO-JAPONÊS_001_1080p.mp4">
+    </video>
+  </footer>
+</body>
+</html>
